@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilory;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+#nav-part1{
+    display: flex;
+    justify-content: space-between;
+    width: 41%;
+}
+#nav-part2{
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+}
+#nav h3{
+    font-size: 20px;
+    font-weight: 600;
+}
+#nav h2{
+    font-size: 20px;
+    font-weight: 600;
+}
+#nav h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+#content{
+    margin-top: 40px;
+    padding: 40px 65px;
+}
+#content h3{
+    font-size: 40px;
+    font-weight: 600;
+}
+#content h1{
+    margin-top: 20px;
+    font-size: 150px;
+    line-height: 140px;
+    font-weight: 500;
+    letter-spacing: -3px;
+}
+#case{
+    padding: 40px 50px;
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#case h4{
+    font-size: 20px;
+    font-weight: 500;
+}
+#case h5{
+    font-size: 20px;
+    font-weight: 500;
+}
+#right{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+#line{
+    /* for to create simple line horizontally */
+    height: 2px;
+    width: 160px;
+    background-color: black;
+}
+#projects{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 65px;
+    gap: 70px;
+}
+.elem{
+    width: 50%;
+}
+.elem-img{
+    height: 700px;
+    background-color:rgb(139, 198, 207);
+    width: 100%;
+    border-radius: 30px;
+    background-size: cover;
+    background-position: center;
+}
+#img1{
+    background-image: url(https://images.unsplash.com/photo-1761429944585-6b0e475499cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687);
+}
+#img2{
+    background-image: url(https://images.unsplash.com/photo-1759353521781-7662cb209271?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM3fFM0TUtMQXNCQjc0fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600);
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+}
+.bottom i{
+    padding: 15px 30px;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+.bottom i:hover{
+    background-color: black;
+    color: white;
+}
